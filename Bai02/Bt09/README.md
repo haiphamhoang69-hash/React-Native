@@ -23,8 +23,29 @@ JavaScript
 React Hooks (useState, useEffect, useRef)
 Animated API
 StyleSheet
+4. Hình ảnh
+Trang chủ
 
-6. Hướng dẫn sử dụng
+<img width="324" height="626" alt="image" src="https://github.com/user-attachments/assets/3075a819-ffbe-4d28-b0a5-087fd67a5625" />
+
+Trang tiếng anh cơ bản
+
+<img width="339" height="629" alt="image" src="https://github.com/user-attachments/assets/f0732858-d059-4ab2-a649-a3f416034a4d" />
+
+Trang động vật
+
+<img width="328" height="621" alt="image" src="https://github.com/user-attachments/assets/f1752bcb-8146-4346-84a0-d8275c8d3c73" />
+
+Trang công nghệ
+
+<img width="323" height="617" alt="image" src="https://github.com/user-attachments/assets/1041c48d-ca65-48fa-8fd9-d512f6776df9" />
+
+Trang hoàn thành
+
+<img width="326" height="621" alt="image" src="https://github.com/user-attachments/assets/6c2a900e-4455-42a8-bafa-30ec57516c67" />
+
+
+5. Hướng dẫn sử dụng
 Mở ứng dụng FlashLearn.
 Chọn một bộ từ vựng muốn học.
 Nhấn vào Flashcard để xem nghĩa tiếng Việt.
@@ -33,7 +54,7 @@ Nhấn Tiếp theo để chuyển sang từ mới.
 Nhấn Quay lại nếu muốn xem từ trước.
 Sau khi học hết bộ từ, ứng dụng hiển thị màn hình tổng kết.
 Có thể chọn Học lại hoặc quay về Trang chủ.
-7. Link chạy ứng dụng Expo
+6. Link chạy ứng dụng Expo
 
 🔗 Link Expo Snack:
 
