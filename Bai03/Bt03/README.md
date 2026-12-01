@@ -40,3 +40,18 @@ useWindowDimensions: Theo dõi chiều rộng và chiều cao màn hình.
 6. Liên kết chạy ứng dụng
 
 Expo Snack: https://snack.expo.dev/@phamhoanghai/screenapp
+
+7. Kết quả đạt được
+Xây dựng thành công ứng dụng giới thiệu sản phẩm đồng hồ với tên cửa hàng ĐỒNG HỒ STORE.
+
+Hiển thị chính xác chiều rộng và chiều cao vùng hiển thị của thiết bị.
+
+Nhận diện được hướng màn hình ngang và dọc.
+
+Hiển thị đầy đủ 6 sản phẩm đồng hồ cùng hình ảnh, tên, giá và thông tin sản phẩm.
+
+Tự động thay đổi bố cục từ 1 cột sang 2 hoặc 3 cột tùy theo kích thước màn hình.
+
+Giao diện tự động cập nhật khi người dùng xoay màn hình hoặc thay đổi kích thước cửa sổ.
+
+Tách thành công Component WatchCard, giúp tái sử dụng giao diện và quản lý mã nguồn dễ dàng hơn.
