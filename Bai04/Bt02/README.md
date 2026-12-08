@@ -63,70 +63,40 @@ Dữ liệu được lưu trữ trên thiết bị bằng AsyncStorage.
 
 ## 4. Giao diện ứng dụng
 
-### .1. Giao diện chính
+### 4.1. Giao diện chính
 
 
 <img width="313" height="646" alt="image" src="https://github.com/user-attachments/assets/dff0c493-c915-489d-abc8-3865e9f4f994" />
 
 
-### 5.2. Giao diện thêm ghi chú
+### 4.2. Giao diện thêm ghi chú
 
 
 
 
-### 5.3. Giao diện chỉnh sửa ghi chú
+### 4.3. Giao diện chỉnh sửa ghi chú
 
 ![Giao diện chỉnh sửa](images/edit-note.png)
 
-### 5.4. Giao diện xác nhận xóa
+### 4.4. Giao diện xác nhận xóa
 
 ![Giao diện xác nhận xóa](images/delete-confirm.png)
 
-### 5.5. Giao diện thống kê
+### 4.5. Giao diện thống kê
 
 ![Giao diện thống kê](images/statistics.png)
 
-### 5.6. Giao diện sao lưu và khôi phục
+### 4.6. Giao diện sao lưu và khôi phục
 
 ![Giao diện sao lưu](images/backup.png)
 
 ---
 
-## 6. Link chạy ứng dụng Expo Snack
+## 5. Link chạy ứng dụng Expo Snack
 
 **Link Expo Snack:**
 
 [DÁN LINK EXPO SNACK CỦA BẠN VÀO ĐÂY](https://snack.expo.dev/)
-
----
-
-## 7. Hướng dẫn sử dụng
-
-1. Mở ứng dụng bằng link Expo Snack.
-2. Nhấn Thêm ghi chú để tạo ghi chú mới.
-3. Nhập tiêu đề, nội dung và chọn danh mục.
-4. Nhấn Lưu ghi chú.
-5. Sử dụng nút Sửa để chỉnh sửa ghi chú.
-6. Sử dụng nút Xóa để xóa ghi chú sau khi xác nhận.
-7. Sử dụng thanh tìm kiếm để tìm ghi chú.
-8. Sử dụng chức năng Sao lưu và Khôi phục để quản lý dữ liệu.
-
----
-
-## 8. Kiểm thử ứng dụng
-
-| STT | Nội dung kiểm thử | Kết quả |
-|---|---|---|
-| 1 | Thêm ghi chú | Thành công |
-| 2 | Chỉnh sửa ghi chú | Thành công |
-| 3 | Xóa ghi chú | Thành công |
-| 4 | Xác nhận xóa | Thành công |
-| 5 | Hủy xóa | Thành công |
-| 6 | Tìm kiếm ghi chú | Thành công |
-| 7 | Thống kê danh mục | Thành công |
-| 8 | Sao lưu dữ liệu | Thành công |
-| 9 | Khôi phục dữ liệu | Thành công |
-| 10 | Lưu dữ liệu | Thành công |
 
 ---
 
