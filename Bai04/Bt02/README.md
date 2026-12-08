@@ -72,35 +72,31 @@ Dữ liệu được lưu trữ trên thiết bị bằng AsyncStorage.
 ### 4.2. Giao diện thêm ghi chú
 
 
+<img width="314" height="512" alt="image" src="https://github.com/user-attachments/assets/3744676b-f5d4-460d-84df-1bb8a676fd06" />
 
 
 ### 4.3. Giao diện chỉnh sửa ghi chú
 
-![Giao diện chỉnh sửa](images/edit-note.png)
+
+<img width="289" height="441" alt="image" src="https://github.com/user-attachments/assets/5bb226c2-8f08-4072-bf6c-89db5d39a1c8" />
+
 
 ### 4.4. Giao diện xác nhận xóa
 
-![Giao diện xác nhận xóa](images/delete-confirm.png)
 
-### 4.5. Giao diện thống kê
+<img width="296" height="210" alt="image" src="https://github.com/user-attachments/assets/bf6d2739-1743-42f3-9685-9af1705fa060" />
 
-![Giao diện thống kê](images/statistics.png)
 
-### 4.6. Giao diện sao lưu và khôi phục
-
-![Giao diện sao lưu](images/backup.png)
-
----
 
 ## 5. Link chạy ứng dụng Expo Snack
 
 **Link Expo Snack:**
 
-[DÁN LINK EXPO SNACK CỦA BẠN VÀO ĐÂY](https://snack.expo.dev/)
+https://snack.expo.dev/@phamhoanghai/notebookapp
 
 ---
 
-## 9. Kết luận
+## 6. Kết luận
 
 Qua bài thực hành, em đã xây dựng được ứng dụng My Notebook với các chức năng quản lý ghi chú cơ bản.
 
