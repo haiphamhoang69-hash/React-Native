@@ -74,6 +74,7 @@ Dữ liệu được lưu trữ trên thiết bị bằng AsyncStorage.
 
 
 
+
 ### 5.3. Giao diện chỉnh sửa ghi chú
 
 ![Giao diện chỉnh sửa](images/edit-note.png)
