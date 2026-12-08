@@ -31,35 +31,42 @@ React Hooks	Quản lý trạng thái
 Switch	Bật/tắt thông báo và giao diện
 
 📱 4. Giao diện ứng dụng
+
 Ảnh 1: Giao diện chính
 
 
+<img width="318" height="613" alt="image" src="https://github.com/user-attachments/assets/de96c616-63ad-41f1-8738-27b2785b4c39" />
 
 
 Ảnh 2: Thông tin cá nhân
-📸 Chèn ảnh phần nhập họ tên và email tại đây.
 
-!Thông tin cá nhân
+
+<img width="295" height="243" alt="image" src="https://github.com/user-attachments/assets/7fb63347-eb21-479d-8e55-7a8ceaf101da" />
+
 
 Ảnh 3: Cài đặt ngôn ngữ và cỡ chữ
-📸 Chèn ảnh tại đây.
 
-!Ngôn ngữ và cỡ chữ
+
+<img width="288" height="144" alt="image" src="https://github.com/user-attachments/assets/58e53633-03fb-4686-80be-e0f78e0efd98" />
+
 
 Ảnh 4: Giao diện sáng và tối
-📸 Chèn ảnh tại đây.
 
-!Giao diện sáng tối
+
+<img width="288" height="92" alt="image" src="https://github.com/user-attachments/assets/bed1e806-240b-4f90-99a4-59c57a4fc6de" />
+
 
 Ảnh 5: Thông tin đã lưu
-📸 Chèn ảnh thông tin hiển thị bên dưới nút khôi phục tại đây.
 
-!Thông tin đã lưu
+
+<img width="288" height="501" alt="image" src="https://github.com/user-attachments/assets/730850c8-2cf5-4c33-9e8e-1b105c21e9a2" />
+
 
 Ảnh 6: Hộp thoại xác nhận khôi phục
-📸 Chèn ảnh hộp thoại Đồng ý / Không tại đây.
 
-!Khôi phục mặc định
+
+<img width="311" height="301" alt="image" src="https://github.com/user-attachments/assets/ae959c99-d8e1-443f-9694-900d2cc48e31" />
+
 
 💾 5. Cơ chế lưu trữ dữ liệu
 
