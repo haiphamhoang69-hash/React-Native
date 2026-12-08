@@ -36,8 +36,6 @@ Switch	Bật/tắt thông báo và giao diện
 
 
 
-!Giao diện chính
-
 Ảnh 2: Thông tin cá nhân
 📸 Chèn ảnh phần nhập họ tên và email tại đây.
 
