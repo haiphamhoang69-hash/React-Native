@@ -1,22 +1,10 @@
-🎓 STUDENT MANAGER – ỨNG DỤNG QUẢN LÝ SINH VIÊN
-1. Thông tin bài tập
-Họ và tên: Phạm Hoàng Hải
-Môn học: Cơ sở dữ liệu và lưu trữ trên thiết bị di động
-Bài tập: Bài 04 – Bài tập 03
-Tên ứng dụng: StudentApp
-Công nghệ: React Native, Expo Snack
-Cơ sở dữ liệu: expo-sqlite
-2. Link ứng dụng Expo Snack
+Bài tập 3. Ứng dụng quản lý sinh viên (Student Manager)
 
-🔗 Link ứng dụng StudentApp:
+1. Link ứng dụng Expo Snack
 
-👉 DÁN LINK EXPO SNACK CỦA BẠN VÀO ĐÂY
+https://snack.expo.dev/@phamhoanghai/studentapp
 
-🔗 Link GitHub Bt03:
-
-👉 DÁN LINK GITHUB REPOSITORY CỦA BẠN VÀO ĐÂY
-
-3. Giới thiệu ứng dụng
+2. Giới thiệu ứng dụng
 
 Student Manager là ứng dụng quản lý sinh viên được xây dựng bằng React Native và Expo Snack.
 
@@ -24,8 +12,8 @@ Student Manager là ứng dụng quản lý sinh viên được xây dựng bằ
 
 Ứng dụng hỗ trợ giao diện Android và Web.
 
-4. Các chức năng chính
-4.1. Quản lý sinh viên
+3. Các chức năng chính
+3.1. Quản lý sinh viên
 Hiển thị danh sách sinh viên.
 Thêm sinh viên mới.
 Sửa thông tin sinh viên.
@@ -33,122 +21,72 @@ Xóa sinh viên.
 Kiểm tra dữ liệu đầu vào.
 Không cho phép trùng mã sinh viên.
 Xác nhận trước khi xóa sinh viên.
-4.2. Quản lý lớp học
+3.2. Quản lý lớp học
 Hiển thị danh sách lớp.
 Thêm lớp học.
 Sửa tên lớp.
 Xóa lớp học.
 Xác nhận trước khi xóa.
-4.3. Tìm kiếm và sắp xếp
+3.3. Tìm kiếm và sắp xếp
 Tìm kiếm theo mã sinh viên.
 Tìm kiếm theo họ tên.
 Lọc sinh viên theo lớp.
 Sắp xếp theo họ tên.
 Sắp xếp theo điểm.
-4.4. Thống kê
+3.4. Thống kê
 Tổng số lớp học.
 Tổng số sinh viên.
 Điểm trung bình toàn trường.
 Số lượng sinh viên từng lớp.
 Điểm trung bình từng lớp.
-5. Cơ sở dữ liệu
 
-Ứng dụng gồm hai bảng:
-
-Bảng classes
-Trường	Kiểu dữ liệu
-id	INTEGER PRIMARY KEY
-name	TEXT
-Bảng students
-Trường	Kiểu dữ liệu
-id	INTEGER PRIMARY KEY
-class_id	INTEGER
-code	TEXT
-fullname	TEXT
-email	TEXT
-phone	TEXT
-score	REAL
-
-Quan hệ: Một lớp học có nhiều sinh viên (One-to-Many).
-
-6. Hình ảnh giao diện ứng dụng
+4. Hình ảnh giao diện ứng dụng
 Hình 1. Giao diện chính
 
-!Giao diện chính
 
-Hình 2. Danh sách sinh viên
+<img width="321" height="643" alt="image" src="https://github.com/user-attachments/assets/4f7cbf44-bd60-4557-8176-62f8ed3f9902" />
 
-!Danh sách sinh viên
 
-Hình 3. Thêm sinh viên
+Hình 2. Thêm sinh viên
 
-!Thêm sinh viên
 
-Hình 4. Sửa thông tin sinh viên
+<img width="306" height="529" alt="image" src="https://github.com/user-attachments/assets/c44311ae-45c3-4941-9906-4f7cfa741881" />
 
-!Sửa sinh viên
 
-Hình 5. Xác nhận xóa sinh viên
+Hình 3. Sửa thông tin sinh viên
 
-!Xác nhận xóa
 
-Hình 6. Quản lý lớp học
+<img width="312" height="548" alt="image" src="https://github.com/user-attachments/assets/2f111661-897a-414a-b4ef-01ca769759fd" />
 
-!Quản lý lớp học
 
-Hình 7. Thêm và sửa lớp học
+Hình 4. Xác nhận xóa sinh viên
 
-!Thêm sửa lớp học
 
-Hình 8. Thống kê sinh viên
+<img width="318" height="236" alt="image" src="https://github.com/user-attachments/assets/bb728d2b-983d-4e89-8789-52b8f2f47055" />
 
-!Thống kê
 
-Hình 9. Giao diện ứng dụng trên Web
+Hình 5. Quản lý lớp học
 
-!Giao diện Web
 
-7. Cấu trúc thư mục dự án
-text
-Bt03/
-│
-├── App.js
-│
-├── database/
-│   └── database.js
-│
-├── components/
-│   ├── StudentCard.js
-│   └── ConfirmDelete.js
-│
-├── screens/
-│   ├── StudentScreen.js
-│   ├── ClassScreen.js
-│   └── StatisticsScreen.js
-│
-├── images/
-│   ├── home.png
-│   ├── students.png
-│   ├── add-student.png
-│   ├── edit-student.png
-│   ├── delete-student.png
-│   ├── classes.png
-│   ├── edit-class.png
-│   ├── statistics.png
-│   └── web.png
-│
-└── README.md
+<img width="333" height="398" alt="image" src="https://github.com/user-attachments/assets/6b0b0018-d2f0-4305-a431-8a39839a0a0d" />
 
-8. Kiểm thử ứng dụng
-Có ít nhất 3 lớp học.
-Có ít nhất 20 sinh viên.
-Kiểm tra chức năng thêm, sửa, xóa.
-Kiểm tra tìm kiếm sinh viên.
-Kiểm tra lọc theo lớp.
-Kiểm tra sắp xếp theo họ tên và điểm.
-Kiểm tra thống kê số lượng và điểm trung bình.
-Kiểm tra dữ liệu sau khi khởi động lại ứng dụng.
-9. Kết luận
+
+Hình 6. Thêm và sửa lớp học
+
+
+<img width="310" height="254" alt="image" src="https://github.com/user-attachments/assets/8569f68f-b6b4-4f38-9842-1df525f8fa47" />
+
+
+<img width="306" height="290" alt="image" src="https://github.com/user-attachments/assets/9daa288f-1687-45cb-8afa-784116c85db8" />
+
+
+Hình 7. Thống kê sinh viên
+
+
+<img width="316" height="536" alt="image" src="https://github.com/user-attachments/assets/a5aee477-533f-4c3e-a26b-3c5ede45d489" />
+
+
+5. Kết luận
 
 Qua bài thực hành, em đã xây dựng được ứng dụng Student Manager với các chức năng quản lý lớp học và sinh viên.
 
